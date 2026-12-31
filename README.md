@@ -2,49 +2,25 @@
 
 <img src="./assets/banner.svg" alt="Alishba Riasat, full-stack developer" width="100%"/>
 
-<br/>
-
-<!-- LET'S TALK -->
-<br/>
+<br/><br/>
 
 <img src="./assets/letstalk-header.svg" alt="Let's talk" width="65%"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://www.linkedin.com/in/alishba-riasat/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" width="180"/></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <a href="mailto:alishbariasatawan@gmail.com"><img src="./assets/badge-email.svg" alt="Email" width="180"/></a>
 
-<br/>
+<br/><br/>
 
-<br/>
-
-<img src="https://cdn.jsdelivr.net/gh/Alishba-Alvi/Alishba-Alvi@main/assets/divider.svg?v=2" alt=""/>
-
-<br/>
-
-<!-- CURRENTLY WORKING IN -->
-<img src="https://cdn.jsdelivr.net/gh/Alishba-Alvi/Alishba-Alvi@main/assets/currentlyworking-header.svg?v=5" alt="Currently Working In"/>
+<img src="./assets/currentlyworking-header.svg" alt="Currently working in" width="65%"/>
 
 <br/>
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,nestjs,postgres,tailwind,git,figma&theme=dark" alt="Tech Stack"/>
 </a>
-
-<br/>
-
-<img src="https://cdn.jsdelivr.net/gh/Alishba-Alvi/Alishba-Alvi@main/assets/divider.svg?v=2" alt=""/>
-
-<br/>
-
-<!-- GITHUB STATS -->
-<img src="https://github-stats-extended.vercel.app/api?username=Alishba-Alvi&show_icons=true&bg_color=FFF9FA&title_color=7F2850&text_color=4A3B40&icon_color=9A4168&hide_border=true" alt="GitHub stats" height="170"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Alishba-Alvi&layout=compact&hide=python&bg_color=FFF9FA&title_color=7F2850&text_color=4A3B40&icon_color=9A4168&hide_border=true" alt="Top languages" height="170"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Alishba-Alvi&background=FFF9FA&ring=7F2850&fire=9A4168&currStreakLabel=7F2850&sideLabels=4A3B40&currStreakNum=4A3B40&sideNums=4A3B40&dates=9A4168&hide_border=true" alt="Contribution streak"/>
 
 <br/>
 
