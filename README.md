@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Alishba Riasat, full-stack developer" width="100%"/>
+<img src="https://cdn.jsdelivr.net/gh/Alishba-Alvi/Alishba-Alvi@main/assets/banner.svg?v=7" alt="Alishba Riasat, full-stack developer" width="100%"/>
 
 <br/>
 
