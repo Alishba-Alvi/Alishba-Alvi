@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<img src="./assets/letstalk-header.svg" alt="Let's talk" width="65%"/>
+<img src="./assets/letstalk-header.svg" alt="Let's talk" width="100%"/>
 
 <br/>
 
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="./assets/currentlyworking-header.svg" alt="Currently working in" width="65%"/>
+<img src="./assets/currentlyworking-header.svg" alt="Currently working in" width="100%"/>
 
 <br/>
 
@@ -29,7 +29,7 @@
 <br/>
 
 <!-- ACTIVITY GRAPH -->
-<img src="./assets/graph-header.svg" alt="My contributions" width="65%"/>
+<img src="./assets/graph-header.svg" alt="My contributions" width="100%"/>
 
 <br/>
 
