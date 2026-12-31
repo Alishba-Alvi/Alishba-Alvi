@@ -1,20 +1,21 @@
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/Alishba-Alvi/Alishba-Alvi@main/assets/banner.svg?v=7" alt="Alishba Riasat, full-stack developer" width="100%"/>
+<img src="./assets/banner.svg" alt="Alishba Riasat, full-stack developer" width="100%"/>
 
 <br/>
 
 <!-- LET'S TALK -->
-<img src="https://cdn.jsdelivr.net/gh/Alishba-Alvi/Alishba-Alvi@main/assets/letstalk-header.svg?v=5" alt="Let's talk" width="55%"/>
-
 <br/>
 
-<a href="https://www.linkedin.com/in/alishba-riasat/">
-  <img src="https://cdn.jsdelivr.net/gh/Alishba-Alvi/Alishba-Alvi@main/assets/badge-linkedin.svg?v=4f5a638" alt="LinkedIn"/>
-</a>&nbsp;&nbsp;
-<a href="mailto:alishbariasatawan@gmail.com">
-  <img src="https://cdn.jsdelivr.net/gh/Alishba-Alvi/Alishba-Alvi@main/assets/badge-email.svg?v=4f5a638" alt="Email"/>
-</a>
+<img src="./assets/letstalk-header.svg" alt="Let's talk" width="65%"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/alishba-riasat/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" width="180"/></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:alishbariasatawan@gmail.com"><img src="./assets/badge-email.svg" alt="Email" width="180"/></a>
+
+<br/>
 
 <br/>
 
