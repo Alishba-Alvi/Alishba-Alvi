@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Alishba Riasat, full-stack developer" width="85%"/>
+  <img src="./assets/banner.svg" alt="Alishba Riasat, full-stack developer" width="100%"/>
 </p>
 
 <p align="center">
@@ -18,10 +18,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Alishba-Alvi/Alishba-Alvi/output/snake.svg" alt="Snake eating my contributions" width="85%"/>
+  <img src="https://raw.githubusercontent.com/Alishba-Alvi/Alishba-Alvi/output/snake.svg" alt="Snake eating my contributions" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="./assets/nextcommit-footer.svg" alt="See you in the next commit" width="85%"/>
+  <img src="./assets/nextcommit-footer.svg" alt="See you in the next commit" width="100%"/>
 </p>
-
