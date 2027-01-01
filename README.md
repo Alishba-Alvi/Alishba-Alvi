@@ -5,26 +5,22 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/stack-board.svg" alt="My stack" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="./assets/graph-header.svg" alt="My contributions" width="260"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Alishba-Alvi/Alishba-Alvi/output/snake.svg" alt="Snake eating my contributions" width="100%"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="./assets/letstalk-header.svg" alt="Let's talk" width="190"/>
+  <img src="./assets/letstalk-panel.svg" alt="Let's talk" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alishba-riasat/"><img src="./assets/btn-connect.svg" alt="LinkedIn" width="220"/></a>&nbsp;&nbsp;
   <a href="mailto:alishbariasatawan@gmail.com"><img src="./assets/btn-message.svg" alt="Email" width="220"/></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/contributions-title.svg" alt="My contributions" width="460"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Alishba-Alvi/Alishba-Alvi/output/snake.svg" alt="Snake eating my contributions" width="100%"/>
 </p>
 
 <br/>
