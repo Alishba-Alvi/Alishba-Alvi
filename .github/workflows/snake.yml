@@ -19,6 +19,9 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=#F4C76B&color_dots=#1A2540,#1F4D4A,#2F8F78,#4FC39E,#7EE0B8
+      - name: Dark panel, no progress bar
+        run: |
+          sed -i -E 's/<rect class="u [^>]*>//g; s/viewBox="-16 -32 880 192" width="880" height="192"([^>]*)>/viewBox="-16 -16 880 144" width="880" height="144"\1><rect x="-16" y="-16" width="880" height="144" rx="16" fill="#0F172A"\/>/' dist/snake.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
